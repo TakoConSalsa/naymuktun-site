@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://naymuktun.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://naymuktun.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://naymuktun.com/es/"/>
+  </url>
+  <url>
+    <loc>https://naymuktun.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://naymuktun.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://naymuktun.com/es/"/>
+  </url>
+  <url>
+    <loc>https://naymuktun.com/tunday/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://naymuktun.com/tunday/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://naymuktun.com/es/tunday/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://naymuktun.com/es/tunday/privacidad/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://naymuktun.com/tunday/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://naymuktun.com/es/tunday/privacidad/"/>
+  </url>
+</urlset>
